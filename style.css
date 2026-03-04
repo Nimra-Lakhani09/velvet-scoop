@@ -1,0 +1,76 @@
+.order{
+    background-color: white;
+    color: #fe3273;
+    font-weight: bold;
+    border-radius: 7px;
+    padding: 7px 20px;
+}
+.image1{
+    position: relative;
+    right: 22px;
+}
+.order:hover{
+    background-color: rgb(205, 146, 75);
+    color: white;
+}
+
+.image2{
+    position: relative;
+    left: 370px;
+    top: 30px;
+}
+
+body{
+    background-color: #fe3273;
+    overflow-x: hidden;
+}
+
+
+.four{
+ position: relative;
+ left: 130px;
+}
+
+.three{
+    text-align: center;
+}
+
+.two{
+    position: relative;
+    left: 110px;
+}
+
+
+
+
+.ice-2{
+    position: relative;
+    left: 80px;
+}
+
+.ice-3{
+    position: relative;
+    left: 10px;
+     text-align: center;
+}
+
+.ice-4{
+    position: relative;
+     left: 30px;
+}
+
+.ice-1{
+    position: relative;
+    left: 70px;
+}
+
+
+.one{
+    text-align: center;
+}
+
+.scoop-5{
+    width: 125px;
+}
+
+
